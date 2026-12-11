@@ -12,6 +12,42 @@
 
 ---
 
+## See it in 2 minutes
+
+> **[Open the interactive dashboard](https://tranvuonghoan.github.io/carelink-ba-portfolio/)** (GitHub Pages) — live filters by region and service type, process models, screen mockups, the 14-KPI scorecard with definitions, and a benefits what-if slider. Every chart can be viewed as a table or downloaded as CSV.
+
+![Headline results](docs/assets/screens/headline.png)
+
+### The problem, in the data
+
+![Problem](docs/assets/screens/problem.png)
+
+### Measured results, 12 weeks after go-live
+
+![Results](docs/assets/screens/results.png)
+
+### Benefits what-if (does the investment survive decay?)
+
+![Benefits](docs/assets/screens/benefits.png)
+
+### Key screens
+
+![Wireframes](docs/assets/screens/wireframes.png)
+
+### Models (generated from the Mermaid source inside the deliverables)
+
+Full-size images, one per row so the text stays readable:
+
+![To-Be claim process](docs/assets/diagrams/tobe_claim.png)
+
+![Data model](docs/assets/diagrams/erd.png)
+
+![Architecture](docs/assets/diagrams/arch.png)
+
+More diagrams (context, capability map, use cases, As-Is claim process) are in the [interactive dashboard](https://tranvuonghoan.github.io/carelink-ba-portfolio/).
+
+---
+
 ## What this project is
 
 RCS is a 180-staff disability and aged-care provider serving 400 participants across three regions. Revenue grew 21.4% over two years while the net surplus margin fell from 3.4% to 1.5%. The cause is not pricing — rates are set externally — it is administrative cost growing faster than scale, driven by a fragmented toolset with no single source of truth.
