@@ -6,7 +6,7 @@
 **Status of this pack:** **Phases 0 to 9 complete — all gates passed. Gate G6 (benefits confirmed and closure): 30 April 2027.** Live since 1 February 2027
 
 
-> **This is a fictional case study.** Riverbend Care Services, its people, figures and quotations are invented for portfolio purposes. It demonstrates end-to-end business analysis method — investigation, business case, requirements, delivery, testing and benefits realisation. It is **not** a record of a real engagement. Drafting was assisted by AI; the analytical direction, scoping and review were mine, and the AI usage log is in `06_To-Be-Design/05-08`.
+> **This is a fictional case study.** Riverbend Care Services, its people, figures and quotations are invented for portfolio purposes. It demonstrates end-to-end business analysis method — investigation, business case, requirements, delivery, testing and benefits realisation. It is **not** a record of a real engagement. I built it with AI as a working tool, one phase at a time (see [How this was built](#how-this-was-built)).
 
 **Start here:** `09-08_Gate-G6-Pack` (closure) · `09-02_Benefits-Realisation-Measurement` · `03-05_Business-Case` · `06-09_Traceability-Matrix` · `08-08_Gate-G5-Pack`.
 
@@ -45,6 +45,20 @@ Full-size images, one per row so the text stays readable:
 ![Architecture](docs/assets/diagrams/arch.png)
 
 More diagrams (context, capability map, use cases, As-Is claim process) are in the [interactive dashboard](https://tranvuonghoan.github.io/carelink-ba-portfolio/).
+
+---
+
+## How this was built
+
+I used AI (Claude) as a working tool, and I set the method rather than asking it for the whole project at once:
+
+1. **One phase at a time.** Ten phases, from governance to benefits realisation. Each phase was delivered, then I confirmed it before the next one started. Nothing was produced "in one go".
+2. **Five rules for every deliverable**, set by me up front: use real figures (not invented ones), keep 100% traceability of codes (stakeholder, requirement, story, test), draw the models as Mermaid diagrams, add an `[Applied knowledge: ...]` line naming the business-analysis technique behind the deliverable, and move to the next phase only after confirmation.
+3. **Figures come from data.** The baselines (9.00% claim rejection, 3.54-day latency, 15.57% recorded within 24 hours and the rest) are recomputed from the synthetic dataset; the analysis workbook `05_Process-and-Data-Modelling/04-11_Data-Analysis-Workbook.xlsx` holds them as live formulas. The dashboard re-computes them live when you filter, and its "Data checks" panel compares the page's totals with the source files.
+4. **Checking between phases.** Numbers and codes were cross-checked across documents as the project grew, and the errors found were fixed in the files rather than left in (for example a double-counted funding wave, placeholder rule codes and wrong cross-references).
+5. **Who did what.** The AI drafted, calculated and formatted inside that structure. I chose the case, set the rules and scope, steered each phase, and approved it before moving on.
+
+The project itself is fictional, and the AI-usage log in `06_To-Be-Design/05-08` is part of that fictional engagement's narrative.
 
 ---
 
